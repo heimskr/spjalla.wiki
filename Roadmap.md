@@ -17,7 +17,7 @@
 * Automatic reconnection
 * ~Userlist in overlay~
 * ~Channel modes~
-* Unique IDs for servers instead of using hostnames
+* ~Unique IDs for servers instead of using hostnames~
 * Window reordering
 * Aliases
 * Window notifications
