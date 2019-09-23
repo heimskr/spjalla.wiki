@@ -25,6 +25,7 @@
 * Tab completion
 * Colors (\x02)
 * Word wrapping
+* Page up/page down
 
 ## Phase 3
 * Full plugin system
