@@ -24,6 +24,7 @@
 * Command history
 * Tab completion
 * Colors (\x02)
+* Word wrapping
 
 ## Phase 3
 * Full plugin system
