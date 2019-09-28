@@ -13,7 +13,7 @@
 
 
 ## Phase 2
-* Better error messages for network failures
+* ~Better error messages for network failures~
 * Automatic reconnection
 * ~Userlist in overlay~
 * ~Channel modes~
@@ -21,14 +21,14 @@
 * Window reordering
 * Aliases
 * Window notifications
-* Command history
+* ~Command history~
 * Tab completion
 * Colors (\x02)
 * Word wrapping
-* Page up/page down
+* ~Page up/page down~
 
 ## Phase 3
-* Full plugin system
+* ~Full plugin system~
 * Push notifications
 * Socket interface
 * Scripting
