@@ -22,8 +22,8 @@
 * Aliases
 * Window notifications
 * ~Command history~
-* Tab completion
-* Colors (\x02)
+* Tab completion (partly done)
+* ~Colors (\x02)~
 * ~Page up/page down~
 
 ## Phase 3
