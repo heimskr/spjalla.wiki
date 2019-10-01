@@ -20,7 +20,7 @@
 * ~Unique IDs for servers instead of using hostnames~
 * Window reordering
 * Aliases
-* Window notifications
+* ~Window notifications~
 * ~Command history~
 * Tab completion (partly done)
 * ~Colors (\x02)~
