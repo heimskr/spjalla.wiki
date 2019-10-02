@@ -22,7 +22,7 @@
 * Aliases
 * ~Window notifications~
 * ~Command history~
-* Tab completion (partly done)
+* ~Tab completion~
 * ~Colors (\x02)~
 * ~Page up/page down~
 
