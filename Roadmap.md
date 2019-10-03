@@ -33,3 +33,4 @@
 * Socket interface
 * Scripting
 * Better Unicode support
+* Logging
