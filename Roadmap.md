@@ -18,7 +18,7 @@
 * ~Userlist in overlay~
 * ~Channel modes~
 * ~Unique IDs for servers instead of using hostnames~
-* Window reordering
+* ~Window reordering~
 * Aliases
 * ~Window notifications~
 * ~Command history~
