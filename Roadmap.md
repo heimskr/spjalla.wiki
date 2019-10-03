@@ -14,7 +14,6 @@
 
 ## Phase 2
 * ~Better error messages for network failures~
-* Automatic reconnection
 * ~Userlist in overlay~
 * ~Channel modes~
 * ~Unique IDs for servers instead of using hostnames~
