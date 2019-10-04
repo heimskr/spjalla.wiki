@@ -18,7 +18,7 @@
 * ~Channel modes~
 * ~Unique IDs for servers instead of using hostnames~
 * ~Window reordering~
-* Aliases (in progress)
+* ~Aliases~
 * ~Window notifications~
 * ~Command history~
 * ~Tab completion~
