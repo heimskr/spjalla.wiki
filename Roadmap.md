@@ -36,3 +36,4 @@
 * Socket interface
 * Scripting
 * Better Unicode support
+* Encryption
