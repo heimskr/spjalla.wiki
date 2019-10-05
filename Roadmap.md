@@ -28,7 +28,7 @@
 ## Phase 3
 * ~Full plugin system~
 * ~Configuration system~
-* Logging (in progress)
+* ~Logging~
 * IRCv3 capability negotiation
 
 ## Phase 4
