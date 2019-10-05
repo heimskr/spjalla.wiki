@@ -12,7 +12,7 @@
 * ~Fix incorrect line rendering~
 
 
-## Phase 2
+## Phase 2 ✅
 * ~Better error messages for network failures~
 * ~Userlist in overlay~
 * ~Channel modes~
@@ -32,4 +32,4 @@
 * Socket interface
 * Scripting
 * Better Unicode support
-* Logging
+* Logging (in progress)
