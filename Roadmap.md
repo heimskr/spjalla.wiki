@@ -28,8 +28,11 @@
 ## Phase 3
 * ~Full plugin system~
 * ~Configuration system~
+* Logging (in progress)
+* IRCv3 capability negotiation
+
+## Phase 4
 * Push notifications
 * Socket interface
 * Scripting
 * Better Unicode support
-* Logging (in progress)
