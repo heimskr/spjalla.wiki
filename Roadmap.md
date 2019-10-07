@@ -29,7 +29,7 @@
 * ~Full plugin system~
 * ~Configuration system~
 * ~Logging~
-* IRCv3 capability negotiation
+* ~IRCv3 capability negotiation~
 
 ## Phase 4
 * Push notifications
