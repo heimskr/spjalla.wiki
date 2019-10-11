@@ -30,6 +30,7 @@
 * ~Configuration system~
 * ~Logging~
 * ~IRCv3 capability negotiation~
+* Configurable highlights
 
 ## Phase 4
 * Push notifications
