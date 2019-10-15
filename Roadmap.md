@@ -31,6 +31,7 @@
 * ~Logging~
 * ~IRCv3 capability negotiation~
 * Configurable highlights
+* `/whois`
 
 ## Phase 4
 * Push notifications
