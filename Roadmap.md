@@ -39,3 +39,4 @@
 * Scripting
 * Better Unicode support
 * Encryption
+* Mice?
