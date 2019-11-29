@@ -37,6 +37,6 @@
 * Push notifications
 * Socket interface
 * Scripting
-* Better Unicode support
+* Better Unicode support (a little bit)
 * Encryption
 * ~Mice?~
